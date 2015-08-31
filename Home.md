@@ -2,6 +2,19 @@
 
 ##We can  make our Wiki here.
 
-#It uses regular Wiki markup syntax
+###It uses regular Wiki markup syntax
 
-This is just a placeholder
+This is **just** a *placeholder*
+
+>Quotes
+
+*This
+*is 
+*a
+*list
+
+    This is code
+
+-----
+
+![This is a sword](http://pngimg.com/upload/sword_PNG5518.png)
